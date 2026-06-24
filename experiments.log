@@ -1,0 +1,147 @@
+Initializing directories...
+Generating Sliding-Tile Puzzle instances...
+
+--- Running Grid Benchmarks ---
+Running on Grid instance: Open_Short...
+  A*           | Cost:   4.24 | Exp:      3 | Gen:     24 | Time: 0.0002s
+  WA* (1.5)    | Cost:   4.24 | Exp:      3 | Gen:     24 | Time: 0.0002s
+  WA* (2.0)    | Cost:   4.24 | Exp:      3 | Gen:     24 | Time: 0.0002s
+  WA* (3.0)    | Cost:   4.24 | Exp:      3 | Gen:     24 | Time: 0.0002s
+  AWA* (3.0)   | Cost:   4.24 | Exp:      3 | Gen:     24 | Time: 0.0002s
+  ARA* (3.0)   | Cost:   4.24 | Exp:      3 | Gen:     24 | Time: 0.0005s
+  ReWA* (3.0)  | Cost:   4.24 | Exp:     27 | Gen:    216 | Time: 0.0016s
+Running on Grid instance: Open_Medium...
+  A*           | Cost:  11.31 | Exp:      8 | Gen:     64 | Time: 0.0005s
+  WA* (1.5)    | Cost:  11.31 | Exp:      8 | Gen:     64 | Time: 0.0004s
+  WA* (2.0)    | Cost:  11.31 | Exp:      8 | Gen:     64 | Time: 0.0004s
+  WA* (3.0)    | Cost:  11.31 | Exp:      8 | Gen:     64 | Time: 0.0004s
+  AWA* (3.0)   | Cost:  11.31 | Exp:      8 | Gen:     64 | Time: 0.0006s
+  ARA* (3.0)   | Cost:  11.31 | Exp:      8 | Gen:     64 | Time: 0.0010s
+  ReWA* (3.0)  | Cost:  11.31 | Exp:     58 | Gen:    464 | Time: 0.0034s
+Running on Grid instance: Open_Long...
+  A*           | Cost:  24.04 | Exp:     17 | Gen:    136 | Time: 0.0009s
+  WA* (1.5)    | Cost:  24.04 | Exp:     17 | Gen:    136 | Time: 0.0009s
+  WA* (2.0)    | Cost:  24.04 | Exp:     17 | Gen:    136 | Time: 0.0009s
+  WA* (3.0)    | Cost:  24.04 | Exp:     17 | Gen:    136 | Time: 0.0009s
+  AWA* (3.0)   | Cost:  24.04 | Exp:     17 | Gen:    136 | Time: 0.0012s
+  ARA* (3.0)   | Cost:  24.04 | Exp:     17 | Gen:    136 | Time: 0.0022s
+  ReWA* (3.0)  | Cost:  24.04 | Exp:    111 | Gen:    862 | Time: 0.0059s
+Running on Grid instance: Cluttered_Short...
+  A*           | Cost:   3.00 | Exp:      3 | Gen:     13 | Time: 0.0002s
+  WA* (1.5)    | Cost:   3.00 | Exp:      3 | Gen:     13 | Time: 0.0001s
+  WA* (2.0)    | Cost:   3.00 | Exp:      3 | Gen:     13 | Time: 0.0001s
+  WA* (3.0)    | Cost:   3.00 | Exp:      3 | Gen:     13 | Time: 0.0001s
+  AWA* (3.0)   | Cost:   3.00 | Exp:      3 | Gen:     13 | Time: 0.0001s
+  ARA* (3.0)   | Cost:   3.00 | Exp:      3 | Gen:     13 | Time: 0.0002s
+  ReWA* (3.0)  | Cost:   3.00 | Exp:     13 | Gen:     67 | Time: 0.0006s
+Running on Grid instance: Cluttered_Medium...
+  A*           | Cost:  11.31 | Exp:     19 | Gen:    118 | Time: 0.0008s
+  WA* (1.5)    | Cost:  11.31 | Exp:     15 | Gen:     89 | Time: 0.0005s
+  WA* (2.0)    | Cost:  11.31 | Exp:     14 | Gen:     84 | Time: 0.0005s
+  WA* (3.0)    | Cost:  11.90 | Exp:     12 | Gen:     68 | Time: 0.0004s
+  AWA* (3.0)   | Cost:  11.31 | Exp:     24 | Gen:    152 | Time: 0.0010s
+  ARA* (3.0)   | Cost:  11.31 | Exp:     23 | Gen:    144 | Time: 0.0017s
+  ReWA* (3.0)  | Cost:  11.31 | Exp:     58 | Gen:    358 | Time: 0.0026s
+Running on Grid instance: Cluttered_Long...
+  A*           | Cost:  25.46 | Exp:     18 | Gen:    121 | Time: 0.0008s
+  WA* (1.5)    | Cost:  25.46 | Exp:     18 | Gen:    121 | Time: 0.0008s
+  WA* (2.0)    | Cost:  25.46 | Exp:     18 | Gen:    121 | Time: 0.0008s
+  WA* (3.0)    | Cost:  25.46 | Exp:     18 | Gen:    121 | Time: 0.0008s
+  AWA* (3.0)   | Cost:  25.46 | Exp:     18 | Gen:    121 | Time: 0.0011s
+  ARA* (3.0)   | Cost:  25.46 | Exp:     18 | Gen:    121 | Time: 0.0019s
+  ReWA* (3.0)  | Cost:  25.46 | Exp:     50 | Gen:    307 | Time: 0.0024s
+Running on Grid instance: Maze_Short...
+  A*           | Cost:   4.00 | Exp:      4 | Gen:      8 | Time: 0.0001s
+  WA* (1.5)    | Cost:   4.00 | Exp:      4 | Gen:      8 | Time: 0.0001s
+  WA* (2.0)    | Cost:   4.00 | Exp:      4 | Gen:      8 | Time: 0.0002s
+  WA* (3.0)    | Cost:   4.00 | Exp:      4 | Gen:      8 | Time: 0.0001s
+  AWA* (3.0)   | Cost:   4.00 | Exp:      4 | Gen:      8 | Time: 0.0001s
+  ARA* (3.0)   | Cost:   4.00 | Exp:      4 | Gen:      8 | Time: 0.0002s
+  ReWA* (3.0)  | Cost:   4.00 | Exp:      8 | Gen:     12 | Time: 0.0002s
+Running on Grid instance: Maze_Medium...
+  A*           | Cost:  51.46 | Exp:    104 | Gen:    277 | Time: 0.0021s
+  WA* (1.5)    | Cost:  51.46 | Exp:    104 | Gen:    277 | Time: 0.0021s
+  WA* (2.0)    | Cost:  51.46 | Exp:    104 | Gen:    277 | Time: 0.0021s
+  WA* (3.0)    | Cost:  51.46 | Exp:    104 | Gen:    277 | Time: 0.0021s
+  AWA* (3.0)   | Cost:  51.46 | Exp:    105 | Gen:    279 | Time: 0.0025s
+  ARA* (3.0)   | Cost:  51.46 | Exp:    105 | Gen:    279 | Time: 0.0032s
+  ReWA* (3.0)  | Cost:  51.46 | Exp:    108 | Gen:    281 | Time: 0.0028s
+Running on Grid instance: Maze_Long...
+  A*           | Cost:  32.63 | Exp:     50 | Gen:    151 | Time: 0.0017s
+  WA* (1.5)    | Cost:  32.63 | Exp:     32 | Gen:     97 | Time: 0.0005s
+  WA* (2.0)    | Cost:  32.63 | Exp:     32 | Gen:     97 | Time: 0.0004s
+  WA* (3.0)    | Cost:  32.63 | Exp:     31 | Gen:     95 | Time: 0.0004s
+  AWA* (3.0)   | Cost:  32.63 | Exp:     50 | Gen:    149 | Time: 0.0008s
+  ARA* (3.0)   | Cost:  32.63 | Exp:     49 | Gen:    147 | Time: 0.0011s
+  ReWA* (3.0)  | Cost:  32.63 | Exp:     35 | Gen:     99 | Time: 0.0006s
+
+--- Running 8-Puzzle Benchmarks ---
+Running on 8-puzzle instance: 8-Puzzle_Depth_4...
+  A*           | Cost:   4.00 | Exp:      4 | Gen:     12 | Time: 0.0001s
+  WA* (1.5)    | Cost:   4.00 | Exp:      4 | Gen:     12 | Time: 0.0001s
+  WA* (2.0)    | Cost:   4.00 | Exp:      4 | Gen:     12 | Time: 0.0001s
+  WA* (3.0)    | Cost:   4.00 | Exp:      4 | Gen:     12 | Time: 0.0001s
+  AWA* (3.0)   | Cost:   4.00 | Exp:      4 | Gen:     12 | Time: 0.0001s
+  ARA* (3.0)   | Cost:   4.00 | Exp:      4 | Gen:     12 | Time: 0.0002s
+  ReWA* (3.0)  | Cost:   4.00 | Exp:    203 | Gen:    566 | Time: 0.0054s
+Running on 8-puzzle instance: 8-Puzzle_Depth_8...
+  A*           | Cost:   8.00 | Exp:      8 | Gen:     22 | Time: 0.0002s
+  WA* (1.5)    | Cost:   8.00 | Exp:      8 | Gen:     22 | Time: 0.0002s
+  WA* (2.0)    | Cost:   8.00 | Exp:      8 | Gen:     22 | Time: 0.0002s
+  WA* (3.0)    | Cost:   8.00 | Exp:      8 | Gen:     22 | Time: 0.0002s
+  AWA* (3.0)   | Cost:   8.00 | Exp:      8 | Gen:     22 | Time: 0.0002s
+  ARA* (3.0)   | Cost:   8.00 | Exp:      8 | Gen:     22 | Time: 0.0003s
+  ReWA* (3.0)  | Cost:   8.00 | Exp:    247 | Gen:    668 | Time: 0.0061s
+Running on 8-puzzle instance: 8-Puzzle_Depth_12...
+  A*           | Cost:  12.00 | Exp:     24 | Gen:     65 | Time: 0.0004s
+  WA* (1.5)    | Cost:  12.00 | Exp:     12 | Gen:     34 | Time: 0.0003s
+  WA* (2.0)    | Cost:  12.00 | Exp:     12 | Gen:     34 | Time: 0.0002s
+  WA* (3.0)    | Cost:  12.00 | Exp:     12 | Gen:     34 | Time: 0.0002s
+  AWA* (3.0)   | Cost:  12.00 | Exp:     12 | Gen:     34 | Time: 0.0004s
+  ARA* (3.0)   | Cost:  12.00 | Exp:     12 | Gen:     34 | Time: 0.0005s
+  ReWA* (3.0)  | Cost:  12.00 | Exp:    105 | Gen:    280 | Time: 0.0066s
+Running on 8-puzzle instance: 8-Puzzle_Depth_16...
+  A*           | Cost:  16.00 | Exp:    114 | Gen:    313 | Time: 0.0019s
+  WA* (1.5)    | Cost:  16.00 | Exp:     52 | Gen:    147 | Time: 0.0010s
+  WA* (2.0)    | Cost:  16.00 | Exp:     70 | Gen:    194 | Time: 0.0013s
+  WA* (3.0)    | Cost:  22.00 | Exp:     92 | Gen:    247 | Time: 0.0016s
+  AWA* (3.0)   | Cost:  16.00 | Exp:    111 | Gen:    301 | Time: 0.0026s
+  ARA* (3.0)   | Cost:  16.00 | Exp:    178 | Gen:    484 | Time: 0.0089s
+  ReWA* (3.0)  | Cost:  22.00 | Exp:    155 | Gen:    418 | Time: 0.0037s
+Running on 8-puzzle instance: 8-Puzzle_Depth_20...
+  A*           | Cost:  20.00 | Exp:    352 | Gen:    946 | Time: 0.0057s
+  WA* (1.5)    | Cost:  20.00 | Exp:    130 | Gen:    359 | Time: 0.0024s
+  WA* (2.0)    | Cost:  20.00 | Exp:     75 | Gen:    208 | Time: 0.0014s
+  WA* (3.0)    | Cost:  26.00 | Exp:     97 | Gen:    261 | Time: 0.0017s
+  AWA* (3.0)   | Cost:  20.00 | Exp:    178 | Gen:    482 | Time: 0.0039s
+  ARA* (3.0)   | Cost:  20.00 | Exp:    415 | Gen:   1114 | Time: 0.0327s
+  ReWA* (3.0)  | Cost:  22.00 | Exp: 100000 | Gen: 266100 | Time: 2.3443s
+
+--- Running 15-Puzzle Benchmarks ---
+Running on 15-puzzle instance: 15-Puzzle_Walk_6...
+  A*           | Cost:   6.00 | Exp:      6 | Gen:     19 | Time: 0.0002s
+  WA* (1.5)    | Cost:   6.00 | Exp:      6 | Gen:     19 | Time: 0.0001s
+  WA* (2.0)    | Cost:   6.00 | Exp:      6 | Gen:     19 | Time: 0.0002s
+  WA* (3.0)    | Cost:   6.00 | Exp:      6 | Gen:     19 | Time: 0.0001s
+  AWA* (3.0)   | Cost:   6.00 | Exp:      6 | Gen:     19 | Time: 0.0002s
+  ARA* (3.0)   | Cost:   6.00 | Exp:      6 | Gen:     19 | Time: 0.0003s
+  ReWA* (3.0)  | Cost:   6.00 | Exp:    769 | Gen:   2380 | Time: 0.0198s
+Running on 15-puzzle instance: 15-Puzzle_Walk_12...
+  A*           | Cost:  12.00 | Exp:     12 | Gen:     37 | Time: 0.0002s
+  WA* (1.5)    | Cost:  12.00 | Exp:     12 | Gen:     37 | Time: 0.0002s
+  WA* (2.0)    | Cost:  12.00 | Exp:     12 | Gen:     37 | Time: 0.0002s
+  WA* (3.0)    | Cost:  12.00 | Exp:     12 | Gen:     37 | Time: 0.0002s
+  AWA* (3.0)   | Cost:  12.00 | Exp:     12 | Gen:     37 | Time: 0.0003s
+  ARA* (3.0)   | Cost:  12.00 | Exp:     12 | Gen:     37 | Time: 0.0005s
+  ReWA* (3.0)  | Cost:  12.00 | Exp:    885 | Gen:   2796 | Time: 0.0262s
+Running on 15-puzzle instance: 15-Puzzle_Walk_18...
+  A*           | Cost:  18.00 | Exp:     47 | Gen:    146 | Time: 0.0009s
+  WA* (1.5)    | Cost:  18.00 | Exp:     42 | Gen:    133 | Time: 0.0008s
+  WA* (2.0)    | Cost:  24.00 | Exp:     34 | Gen:    110 | Time: 0.0007s
+  WA* (3.0)    | Cost:  24.00 | Exp:     32 | Gen:    105 | Time: 0.0007s
+  AWA* (3.0)   | Cost:  18.00 | Exp:    102 | Gen:    323 | Time: 0.0024s
+  ARA* (3.0)   | Cost:  18.00 | Exp:     65 | Gen:    206 | Time: 0.0026s
+  ReWA* (3.0)  | Cost:  24.00 | Exp:   1288 | Gen:   4053 | Time: 0.0326s
+
+WARNING: matplotlib is not installed. Plots could not be generated.
+Experiment run completed successfully (results printed to console).
